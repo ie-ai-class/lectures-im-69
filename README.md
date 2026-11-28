@@ -73,8 +73,18 @@
 
 - Exercise: [PDF](/src/T04_cnn/R1/cnn_basics_student.pdf)
 - Solution: [PDF](/src/T04_cnn/R1/cnn_basics_solution.pdf)
+- Resources:
+  - [Edge Detection (CNN)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S01_edge_cnn.py)
+  - [Edge Detection (MLP)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S02_edge_mlp.py)
 
 ### CNN Architecture and Vision Tasks
 
 - Exercise: [PDF](/src/T04_cnn/R2/architectures_vision_student.pdf)
 - Solution: [PDF](/src/T04_cnn/R2/architectures_vision_solution.pdf)
+- Resources:
+  - [MNIST Classification](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S04_mnist_train.ipynb)
+  - [Classification (ResNet-18)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S06_A_classification.ipynb)
+  - [Object Detection (Faster R-CNN)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S06_B_object_detection.ipynb)
+  - [Semantic Segmentation (DeepLabV3)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S06_C_semantic_segmentation.ipynb)
+  - [Instance Segmentation (Mask R-CNN)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S06_D_instance_segmentation.ipynb)
+  - [OCR (EasyOCR)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S06_E_ocr.ipynb)
