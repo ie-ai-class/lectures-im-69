@@ -82,6 +82,7 @@
 - Exercise: [PDF](/src/T04_cnn/R2/architectures_vision_student.pdf)
 - Solution: [PDF](/src/T04_cnn/R2/architectures_vision_solution.pdf)
 - Resources:
+  - [MNIST Data (Small)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/mnist_small.pickle)
   - [MNIST Classification](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S04_mnist_train.ipynb)
   - [Classification (ResNet-18)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S06_A_classification.ipynb)
   - [Object Detection (Faster R-CNN)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S06_B_object_detection.ipynb)
