@@ -65,7 +65,7 @@
   - [XOR Classification](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T03_ffn_basics/S42_XOR_classification.py)
   - [Diabetes Progression Prediction](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T03_ffn_basics/S43_regression.ipynb)
   - [Iris Species Prediction](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T03_ffn_basics/S44_classification.ipynb)
-- Lecture: Not available
+- Lecture: [PDF](./lectures/T03_ffn_basics/S4.pdf)
 
 ## Convolutional Neural Network
 
@@ -76,6 +76,7 @@
 - Resources:
   - [Edge Detection (CNN)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S01_edge_cnn.py)
   - [Edge Detection (MLP)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S02_edge_mlp.py)
+- Lecture: [PDF](./lectures/T04_cnn/S1.pdf)
 
 ### CNN Architecture and Vision Tasks
 
@@ -89,3 +90,4 @@
   - [Semantic Segmentation (DeepLabV3)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S06_C_semantic_segmentation.ipynb)
   - [Instance Segmentation (Mask R-CNN)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S06_D_instance_segmentation.ipynb)
   - [OCR (EasyOCR)](https://github.com/ie-ai-class/codes-im-69/blob/main/src/T04_cnn_basics/S06_E_ocr.ipynb)
+- Lecture: [PDF](./lectures/T04_cnn/S2.pdf)
